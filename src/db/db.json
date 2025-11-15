@@ -1,1 +1,65 @@
-[]
+[
+  {
+    "id": "a18957c5-850e-4c7a-8da3-dfa901b8d35d",
+    "name": "Gene Grady",
+    "phone": "1-827-832-1115 x438",
+    "email": "Dan_Collier91@hotmail.com",
+    "job": "Global Markets Analyst"
+  },
+  {
+    "id": "ecbde7a1-65b9-40ca-9055-3cc0cb29df08",
+    "name": "Cheryl McGlynn",
+    "phone": "(296) 236-1922 x957",
+    "email": "Madisen87@gmail.com",
+    "job": "Regional Branding Consultant"
+  },
+  {
+    "id": "2650d830-32bd-41cb-88e8-faba9f787786",
+    "name": "Abel Boehm",
+    "phone": "1-814-680-4542 x573",
+    "email": "Hettie71@hotmail.com",
+    "job": "Central Intranet Coordinator"
+  },
+  {
+    "id": "d5ee3b20-312c-41be-8e0d-1edda4139ddb",
+    "name": "Salvador Jacobs",
+    "phone": "369-513-2681 x415",
+    "email": "Arlo66@yahoo.com",
+    "job": "National Metrics Engineer"
+  },
+  {
+    "id": "fba2e311-ed33-40cf-a4c4-aa999de82030",
+    "name": "Marian Botsford",
+    "phone": "1-889-919-3511 x0912",
+    "email": "Ruben_Dare@yahoo.com",
+    "job": "Direct Interactions Executive"
+  },
+  {
+    "id": "09542960-7ed5-42f8-a3f5-929f65f887c8",
+    "name": "Ms. Nadine Stokes",
+    "phone": "(759) 614-7780 x64957",
+    "email": "Yessenia2@hotmail.com",
+    "job": "Internal Quality Representative"
+  },
+  {
+    "id": "36db7a44-3024-4b3b-8b4e-2072f47cf277",
+    "name": "Regina Osinski-Vandervort Jr.",
+    "phone": "380-802-7944 x352",
+    "email": "Tobin.Schulist@gmail.com",
+    "job": "Future Functionality Technician"
+  },
+  {
+    "id": "da674c59-8b43-4d25-85c3-6d09c166c331",
+    "name": "Evan Spinka",
+    "phone": "(782) 460-7172 x179",
+    "email": "Kendra86@yahoo.com",
+    "job": "Regional Markets Facilitator"
+  },
+  {
+    "id": "9f0c9125-d3ea-4841-9b75-76db979dfb72",
+    "name": "Mr. Horace Graham",
+    "phone": "(306) 285-1789 x144",
+    "email": "Beatrice37@yahoo.com",
+    "job": "Global Branding Executive"
+  }
+]
